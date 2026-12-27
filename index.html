@@ -572,43 +572,84 @@
         </a>
       </div>
 
+      <div class="gallery-albums" role="tablist" aria-label="Photo albums">
+        <button class="gallery-album active" data-album="calcutta" role="tab" aria-selected="true">Calcutta <span>22</span></button>
+        <button class="gallery-album" data-album="chandannagar" role="tab" aria-selected="false">Chandannagar <span>6</span></button>
+        <button class="gallery-album" data-album="kumartuli" role="tab" aria-selected="false">Kumartuli <span>27</span></button>
+      </div>
+
       <div class="gallery-slider" id="gallerySlider">
         <div class="gallery-stage">
           <button class="gallery-nav gallery-prev" id="galleryPrev" aria-label="Previous photo">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
           </button>
           <div class="gallery-main">
-            <img src="gallery/gallery-01.webp" alt="Hobby photo 1" id="galleryMainImg" />
+            <img src="gallery/calcutta/calcutta-01.webp" alt="Yellow taxi, Calcutta" id="galleryMainImg" />
           </div>
           <button class="gallery-nav gallery-next" id="galleryNext" aria-label="Next photo">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
           </button>
         </div>
         <div class="gallery-caption">
-          <h3 id="galleryTitle">Hobby photo 1</h3>
-          <p id="galleryCounter">1 / 20</p>
+          <h3 id="galleryTitle">Yellow taxi, Calcutta</h3>
+          <p id="galleryCounter">1 / 22</p>
         </div>
         <div class="gallery-thumbs" id="galleryThumbs">
-          <button class="gallery-thumb active" data-src="gallery/gallery-01.webp" data-alt="Hobby photo 1" aria-label="Show photo 1"><img src="gallery/gallery-01.webp" alt="" loading="lazy" /></button>
-          <button class="gallery-thumb" data-src="gallery/gallery-02.webp" data-alt="Hobby photo 2" aria-label="Show photo 2"><img src="gallery/gallery-02.webp" alt="" loading="lazy" /></button>
-          <button class="gallery-thumb" data-src="gallery/gallery-03.webp" data-alt="Hobby photo 3" aria-label="Show photo 3"><img src="gallery/gallery-03.webp" alt="" loading="lazy" /></button>
-          <button class="gallery-thumb" data-src="gallery/gallery-04.webp" data-alt="Hobby photo 4" aria-label="Show photo 4"><img src="gallery/gallery-04.webp" alt="" loading="lazy" /></button>
-          <button class="gallery-thumb" data-src="gallery/gallery-05.webp" data-alt="Hobby photo 5" aria-label="Show photo 5"><img src="gallery/gallery-05.webp" alt="" loading="lazy" /></button>
-          <button class="gallery-thumb" data-src="gallery/gallery-06.webp" data-alt="Hobby photo 6" aria-label="Show photo 6"><img src="gallery/gallery-06.webp" alt="" loading="lazy" /></button>
-          <button class="gallery-thumb" data-src="gallery/gallery-07.webp" data-alt="Hobby photo 7" aria-label="Show photo 7"><img src="gallery/gallery-07.webp" alt="" loading="lazy" /></button>
-          <button class="gallery-thumb" data-src="gallery/gallery-08.webp" data-alt="Hobby photo 8" aria-label="Show photo 8"><img src="gallery/gallery-08.webp" alt="" loading="lazy" /></button>
-          <button class="gallery-thumb" data-src="gallery/gallery-09.webp" data-alt="Hobby photo 9" aria-label="Show photo 9"><img src="gallery/gallery-09.webp" alt="" loading="lazy" /></button>
-          <button class="gallery-thumb" data-src="gallery/gallery-10.webp" data-alt="Hobby photo 10" aria-label="Show photo 10"><img src="gallery/gallery-10.webp" alt="" loading="lazy" /></button>
-          <button class="gallery-thumb" data-src="gallery/gallery-11.jpeg" data-alt="Hobby photo 11" aria-label="Show photo 11"><img src="gallery/gallery-11.jpeg" alt="" loading="lazy" /></button>
-          <button class="gallery-thumb" data-src="gallery/gallery-12.jpeg" data-alt="Hobby photo 12" aria-label="Show photo 12"><img src="gallery/gallery-12.jpeg" alt="" loading="lazy" /></button>
-          <button class="gallery-thumb" data-src="gallery/gallery-13.jpeg" data-alt="Hobby photo 13" aria-label="Show photo 13"><img src="gallery/gallery-13.jpeg" alt="" loading="lazy" /></button>
-          <button class="gallery-thumb" data-src="gallery/gallery-14.jpeg" data-alt="Hobby photo 14" aria-label="Show photo 14"><img src="gallery/gallery-14.jpeg" alt="" loading="lazy" /></button>
-          <button class="gallery-thumb" data-src="gallery/gallery-15.jpeg" data-alt="Hobby photo 15" aria-label="Show photo 15"><img src="gallery/gallery-15.jpeg" alt="" loading="lazy" /></button>
-          <button class="gallery-thumb" data-src="gallery/gallery-16.jpeg" data-alt="Hobby photo 16" aria-label="Show photo 16"><img src="gallery/gallery-16.jpeg" alt="" loading="lazy" /></button>
-          <button class="gallery-thumb" data-src="gallery/gallery-17.jpeg" data-alt="Hobby photo 17" aria-label="Show photo 17"><img src="gallery/gallery-17.jpeg" alt="" loading="lazy" /></button>
-          <button class="gallery-thumb" data-src="gallery/gallery-18.jpeg" data-alt="Hobby photo 18" aria-label="Show photo 18"><img src="gallery/gallery-18.jpeg" alt="" loading="lazy" /></button>
-          <button class="gallery-thumb" data-src="gallery/gallery-19.jpeg" data-alt="Hobby photo 19" aria-label="Show photo 19"><img src="gallery/gallery-19.jpeg" alt="" loading="lazy" /></button>
-          <button class="gallery-thumb" data-src="gallery/gallery-20.jpeg" data-alt="Hobby photo 20" aria-label="Show photo 20"><img src="gallery/gallery-20.jpeg" alt="" loading="lazy" /></button>
+          <button class="gallery-thumb active" data-album="calcutta" data-src="gallery/calcutta/calcutta-01.webp" data-alt="Yellow taxi, Calcutta" aria-label="Show Calcutta photo 1"><img src="gallery/calcutta/calcutta-01.webp" alt="" loading="lazy" /></button>
+          <button class="gallery-thumb" data-album="calcutta" data-src="gallery/calcutta/calcutta-02.webp" data-alt="Howrah Bridge, from Jagannath Ghat" aria-label="Show Calcutta photo 2"><img src="gallery/calcutta/calcutta-02.webp" alt="" loading="lazy" /></button>
+          <button class="gallery-thumb" data-album="calcutta" data-src="gallery/calcutta/calcutta-03.webp" data-alt="Chandpal Ghat, near Eden Gardens" aria-label="Show Calcutta photo 3"><img src="gallery/calcutta/calcutta-03.webp" alt="" loading="lazy" /></button>
+          <button class="gallery-thumb" data-album="calcutta" data-src="gallery/calcutta/calcutta-04.webp" data-alt="Writers&#39; Building, near BBD Bagh" aria-label="Show Calcutta photo 4"><img src="gallery/calcutta/calcutta-04.webp" alt="" loading="lazy" /></button>
+          <button class="gallery-thumb" data-album="calcutta" data-src="gallery/calcutta/calcutta-05.webp" data-alt="General Post Office, BBD Bagh" aria-label="Show Calcutta photo 5"><img src="gallery/calcutta/calcutta-05.webp" alt="" loading="lazy" /></button>
+          <button class="gallery-thumb" data-album="calcutta" data-src="gallery/calcutta/calcutta-06.webp" data-alt="Bankshall Court, BBD Bagh" aria-label="Show Calcutta photo 6"><img src="gallery/calcutta/calcutta-06.webp" alt="" loading="lazy" /></button>
+          <button class="gallery-thumb" data-album="calcutta" data-src="gallery/calcutta/calcutta-07.webp" data-alt="Ayudh Bhawan, BBD Bagh" aria-label="Show Calcutta photo 7"><img src="gallery/calcutta/calcutta-07.webp" alt="" loading="lazy" /></button>
+          <button class="gallery-thumb" data-album="calcutta" data-src="gallery/calcutta/calcutta-08.webp" data-alt="Dead Letter House, BBD Bagh" aria-label="Show Calcutta photo 8"><img src="gallery/calcutta/calcutta-08.webp" alt="" loading="lazy" /></button>
+          <button class="gallery-thumb" data-album="calcutta" data-src="gallery/calcutta/calcutta-09.jpg" data-alt="Monmotho Ghosh house, Calcutta" aria-label="Show Calcutta photo 9"><img src="gallery/calcutta/calcutta-09.jpg" alt="" loading="lazy" /></button>
+          <button class="gallery-thumb" data-album="calcutta" data-src="gallery/calcutta/calcutta-10.jpg" data-alt="Hara Kutir, house of Roy Bandopadhyay, Calcutta" aria-label="Show Calcutta photo 10"><img src="gallery/calcutta/calcutta-10.jpg" alt="" loading="lazy" /></button>
+          <button class="gallery-thumb" data-album="calcutta" data-src="gallery/calcutta/calcutta-11.jpg" data-alt="Rakhaldas Haldar bari, Bowbazar, Calcutta" aria-label="Show Calcutta photo 11"><img src="gallery/calcutta/calcutta-11.jpg" alt="" loading="lazy" /></button>
+          <button class="gallery-thumb" data-album="calcutta" data-src="gallery/calcutta/calcutta-12.jpg" data-alt="Rakhaldas Haldar bari, Bowbazar, Calcutta" aria-label="Show Calcutta photo 12"><img src="gallery/calcutta/calcutta-12.jpg" alt="" loading="lazy" /></button>
+          <button class="gallery-thumb" data-album="calcutta" data-src="gallery/calcutta/calcutta-13.jpg" data-alt="Rakhaldas Haldar bari, Bowbazar, Calcutta" aria-label="Show Calcutta photo 13"><img src="gallery/calcutta/calcutta-13.jpg" alt="" loading="lazy" /></button>
+          <button class="gallery-thumb" data-album="calcutta" data-src="gallery/calcutta/calcutta-14.jpg" data-alt="Small encounter: mother with her child, Calcutta" aria-label="Show Calcutta photo 14"><img src="gallery/calcutta/calcutta-14.jpg" alt="" loading="lazy" /></button>
+          <button class="gallery-thumb" data-album="calcutta" data-src="gallery/calcutta/calcutta-15.jpg" data-alt="Goyabagan, Calcutta" aria-label="Show Calcutta photo 15"><img src="gallery/calcutta/calcutta-15.jpg" alt="" loading="lazy" /></button>
+          <button class="gallery-thumb" data-album="calcutta" data-src="gallery/calcutta/calcutta-16.jpg" data-alt="Goyabagan, Calcutta" aria-label="Show Calcutta photo 16"><img src="gallery/calcutta/calcutta-16.jpg" alt="" loading="lazy" /></button>
+          <button class="gallery-thumb" data-album="calcutta" data-src="gallery/calcutta/calcutta-17.jpg" data-alt="Goyabagan, Calcutta" aria-label="Show Calcutta photo 17"><img src="gallery/calcutta/calcutta-17.jpg" alt="" loading="lazy" /></button>
+          <button class="gallery-thumb" data-album="calcutta" data-src="gallery/calcutta/calcutta-18.jpg" data-alt="Goyabagan, Calcutta" aria-label="Show Calcutta photo 18"><img src="gallery/calcutta/calcutta-18.jpg" alt="" loading="lazy" /></button>
+          <button class="gallery-thumb" data-album="calcutta" data-src="gallery/calcutta/calcutta-19.jpg" data-alt="Bholanath Dham, Calcutta" aria-label="Show Calcutta photo 19"><img src="gallery/calcutta/calcutta-19.jpg" alt="" loading="lazy" /></button>
+          <button class="gallery-thumb" data-album="calcutta" data-src="gallery/calcutta/calcutta-20.jpg" data-alt="Victoria Memorial Hall, Calcutta" aria-label="Show Calcutta photo 20"><img src="gallery/calcutta/calcutta-20.jpg" alt="" loading="lazy" /></button>
+          <button class="gallery-thumb" data-album="calcutta" data-src="gallery/calcutta/calcutta-21.jpg" data-alt="Victoria Memorial Hall, Calcutta" aria-label="Show Calcutta photo 21"><img src="gallery/calcutta/calcutta-21.jpg" alt="" loading="lazy" /></button>
+          <button class="gallery-thumb" data-album="calcutta" data-src="gallery/calcutta/calcutta-22.jpg" data-alt="Howrah Bridge at night, Calcutta" aria-label="Show Calcutta photo 22"><img src="gallery/calcutta/calcutta-22.jpg" alt="" loading="lazy" /></button>
+          <button class="gallery-thumb" data-album="chandannagar" data-src="gallery/chandannagar/chandannagar-01.jpg" data-alt="City of Lights, Chandannagar" aria-label="Show Chandannagar photo 1" hidden><img src="gallery/chandannagar/chandannagar-01.jpg" alt="" loading="lazy" /></button>
+          <button class="gallery-thumb" data-album="chandannagar" data-src="gallery/chandannagar/chandannagar-02.jpg" data-alt="City of Lights, Chandannagar" aria-label="Show Chandannagar photo 2" hidden><img src="gallery/chandannagar/chandannagar-02.jpg" alt="" loading="lazy" /></button>
+          <button class="gallery-thumb" data-album="chandannagar" data-src="gallery/chandannagar/chandannagar-03.jpg" data-alt="City of Lights, Chandannagar" aria-label="Show Chandannagar photo 3" hidden><img src="gallery/chandannagar/chandannagar-03.jpg" alt="" loading="lazy" /></button>
+          <button class="gallery-thumb" data-album="chandannagar" data-src="gallery/chandannagar/chandannagar-04.jpg" data-alt="City of Lights, Chandannagar" aria-label="Show Chandannagar photo 4" hidden><img src="gallery/chandannagar/chandannagar-04.jpg" alt="" loading="lazy" /></button>
+          <button class="gallery-thumb" data-album="chandannagar" data-src="gallery/chandannagar/chandannagar-05.jpg" data-alt="City of Lights, Chandannagar" aria-label="Show Chandannagar photo 5" hidden><img src="gallery/chandannagar/chandannagar-05.jpg" alt="" loading="lazy" /></button>
+          <button class="gallery-thumb" data-album="chandannagar" data-src="gallery/chandannagar/chandannagar-06.jpg" data-alt="City of Lights, Chandannagar" aria-label="Show Chandannagar photo 6" hidden><img src="gallery/chandannagar/chandannagar-06.jpg" alt="" loading="lazy" /></button>
+          <button class="gallery-thumb" data-album="kumartuli" data-src="gallery/kumartuli/kumartuli-01.webp" data-alt="Near Kumartuli Ghat, Calcutta" aria-label="Show Kumartuli photo 1" hidden><img src="gallery/kumartuli/kumartuli-01.webp" alt="" loading="lazy" /></button>
+          <button class="gallery-thumb" data-album="kumartuli" data-src="gallery/kumartuli/kumartuli-02.webp" data-alt="Kumartuli, Calcutta" aria-label="Show Kumartuli photo 2" hidden><img src="gallery/kumartuli/kumartuli-02.webp" alt="" loading="lazy" /></button>
+          <button class="gallery-thumb" data-album="kumartuli" data-src="gallery/kumartuli/kumartuli-03.jpg" data-alt="Kumartuli, Calcutta" aria-label="Show Kumartuli photo 3" hidden><img src="gallery/kumartuli/kumartuli-03.jpg" alt="" loading="lazy" /></button>
+          <button class="gallery-thumb" data-album="kumartuli" data-src="gallery/kumartuli/kumartuli-04.jpg" data-alt="Kumartuli, Calcutta" aria-label="Show Kumartuli photo 4" hidden><img src="gallery/kumartuli/kumartuli-04.jpg" alt="" loading="lazy" /></button>
+          <button class="gallery-thumb" data-album="kumartuli" data-src="gallery/kumartuli/kumartuli-05.jpg" data-alt="Kumartuli, Calcutta" aria-label="Show Kumartuli photo 5" hidden><img src="gallery/kumartuli/kumartuli-05.jpg" alt="" loading="lazy" /></button>
+          <button class="gallery-thumb" data-album="kumartuli" data-src="gallery/kumartuli/kumartuli-06.jpg" data-alt="Kumartuli, Calcutta" aria-label="Show Kumartuli photo 6" hidden><img src="gallery/kumartuli/kumartuli-06.jpg" alt="" loading="lazy" /></button>
+          <button class="gallery-thumb" data-album="kumartuli" data-src="gallery/kumartuli/kumartuli-07.jpg" data-alt="Kumartuli, Calcutta" aria-label="Show Kumartuli photo 7" hidden><img src="gallery/kumartuli/kumartuli-07.jpg" alt="" loading="lazy" /></button>
+          <button class="gallery-thumb" data-album="kumartuli" data-src="gallery/kumartuli/kumartuli-08.jpg" data-alt="Kumartuli, Calcutta" aria-label="Show Kumartuli photo 8" hidden><img src="gallery/kumartuli/kumartuli-08.jpg" alt="" loading="lazy" /></button>
+          <button class="gallery-thumb" data-album="kumartuli" data-src="gallery/kumartuli/kumartuli-09.jpg" data-alt="Kumartuli, Calcutta" aria-label="Show Kumartuli photo 9" hidden><img src="gallery/kumartuli/kumartuli-09.jpg" alt="" loading="lazy" /></button>
+          <button class="gallery-thumb" data-album="kumartuli" data-src="gallery/kumartuli/kumartuli-10.jpg" data-alt="Kumartuli, Calcutta" aria-label="Show Kumartuli photo 10" hidden><img src="gallery/kumartuli/kumartuli-10.jpg" alt="" loading="lazy" /></button>
+          <button class="gallery-thumb" data-album="kumartuli" data-src="gallery/kumartuli/kumartuli-11.jpg" data-alt="Kumartuli, Calcutta" aria-label="Show Kumartuli photo 11" hidden><img src="gallery/kumartuli/kumartuli-11.jpg" alt="" loading="lazy" /></button>
+          <button class="gallery-thumb" data-album="kumartuli" data-src="gallery/kumartuli/kumartuli-12.jpg" data-alt="Kumartuli, Calcutta" aria-label="Show Kumartuli photo 12" hidden><img src="gallery/kumartuli/kumartuli-12.jpg" alt="" loading="lazy" /></button>
+          <button class="gallery-thumb" data-album="kumartuli" data-src="gallery/kumartuli/kumartuli-13.jpg" data-alt="Kumartuli, Calcutta" aria-label="Show Kumartuli photo 13" hidden><img src="gallery/kumartuli/kumartuli-13.jpg" alt="" loading="lazy" /></button>
+          <button class="gallery-thumb" data-album="kumartuli" data-src="gallery/kumartuli/kumartuli-14.jpg" data-alt="Kumartuli, Calcutta" aria-label="Show Kumartuli photo 14" hidden><img src="gallery/kumartuli/kumartuli-14.jpg" alt="" loading="lazy" /></button>
+          <button class="gallery-thumb" data-album="kumartuli" data-src="gallery/kumartuli/kumartuli-15.jpg" data-alt="Kumartuli, Calcutta" aria-label="Show Kumartuli photo 15" hidden><img src="gallery/kumartuli/kumartuli-15.jpg" alt="" loading="lazy" /></button>
+          <button class="gallery-thumb" data-album="kumartuli" data-src="gallery/kumartuli/kumartuli-16.jpg" data-alt="Kumartuli, Calcutta" aria-label="Show Kumartuli photo 16" hidden><img src="gallery/kumartuli/kumartuli-16.jpg" alt="" loading="lazy" /></button>
+          <button class="gallery-thumb" data-album="kumartuli" data-src="gallery/kumartuli/kumartuli-17.jpg" data-alt="Kumartuli, Calcutta" aria-label="Show Kumartuli photo 17" hidden><img src="gallery/kumartuli/kumartuli-17.jpg" alt="" loading="lazy" /></button>
+          <button class="gallery-thumb" data-album="kumartuli" data-src="gallery/kumartuli/kumartuli-18.jpg" data-alt="Kumartuli, Calcutta" aria-label="Show Kumartuli photo 18" hidden><img src="gallery/kumartuli/kumartuli-18.jpg" alt="" loading="lazy" /></button>
+          <button class="gallery-thumb" data-album="kumartuli" data-src="gallery/kumartuli/kumartuli-19.jpg" data-alt="Kumartuli, Calcutta" aria-label="Show Kumartuli photo 19" hidden><img src="gallery/kumartuli/kumartuli-19.jpg" alt="" loading="lazy" /></button>
+          <button class="gallery-thumb" data-album="kumartuli" data-src="gallery/kumartuli/kumartuli-20.jpg" data-alt="Kumartuli, Calcutta" aria-label="Show Kumartuli photo 20" hidden><img src="gallery/kumartuli/kumartuli-20.jpg" alt="" loading="lazy" /></button>
+          <button class="gallery-thumb" data-album="kumartuli" data-src="gallery/kumartuli/kumartuli-21.jpg" data-alt="Kumartuli, Calcutta" aria-label="Show Kumartuli photo 21" hidden><img src="gallery/kumartuli/kumartuli-21.jpg" alt="" loading="lazy" /></button>
+          <button class="gallery-thumb" data-album="kumartuli" data-src="gallery/kumartuli/kumartuli-22.jpg" data-alt="Kumartuli, Calcutta" aria-label="Show Kumartuli photo 22" hidden><img src="gallery/kumartuli/kumartuli-22.jpg" alt="" loading="lazy" /></button>
+          <button class="gallery-thumb" data-album="kumartuli" data-src="gallery/kumartuli/kumartuli-23.jpg" data-alt="Kumartuli, Calcutta" aria-label="Show Kumartuli photo 23" hidden><img src="gallery/kumartuli/kumartuli-23.jpg" alt="" loading="lazy" /></button>
+          <button class="gallery-thumb" data-album="kumartuli" data-src="gallery/kumartuli/kumartuli-24.jpg" data-alt="Kumartuli, Calcutta" aria-label="Show Kumartuli photo 24" hidden><img src="gallery/kumartuli/kumartuli-24.jpg" alt="" loading="lazy" /></button>
+          <button class="gallery-thumb" data-album="kumartuli" data-src="gallery/kumartuli/kumartuli-25.jpg" data-alt="Kumartuli, Calcutta" aria-label="Show Kumartuli photo 25" hidden><img src="gallery/kumartuli/kumartuli-25.jpg" alt="" loading="lazy" /></button>
+          <button class="gallery-thumb" data-album="kumartuli" data-src="gallery/kumartuli/kumartuli-26.jpg" data-alt="Kumartuli, Calcutta" aria-label="Show Kumartuli photo 26" hidden><img src="gallery/kumartuli/kumartuli-26.jpg" alt="" loading="lazy" /></button>
+          <button class="gallery-thumb" data-album="kumartuli" data-src="gallery/kumartuli/kumartuli-27.jpg" data-alt="Kumartuli, Calcutta" aria-label="Show Kumartuli photo 27" hidden><img src="gallery/kumartuli/kumartuli-27.jpg" alt="" loading="lazy" /></button>
         </div>
       </div>
     </div>

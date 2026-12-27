@@ -119,18 +119,20 @@ const galleryMainImg = document.getElementById('galleryMainImg');
 const galleryTitle = document.getElementById('galleryTitle');
 const galleryCounter = document.getElementById('galleryCounter');
 const galleryThumbs = [...document.querySelectorAll('.gallery-thumb')];
+const albumTabs = [...document.querySelectorAll('.gallery-album')];
+let albumThumbs = galleryThumbs.filter(t => !t.hidden);
 let currentGalleryIndex = 0;
 let galleryInView = false;
 
 function centreActiveThumb() {
-  const thumb = galleryThumbs[currentGalleryIndex];
+  const thumb = albumThumbs[currentGalleryIndex];
   const strip = thumb.parentElement;
   strip.scrollLeft = thumb.offsetLeft - strip.offsetLeft - (strip.clientWidth - thumb.clientWidth) / 2;
 }
 
 function showGalleryImage(index) {
-  currentGalleryIndex = (index + galleryThumbs.length) % galleryThumbs.length;
-  const thumb = galleryThumbs[currentGalleryIndex];
+  currentGalleryIndex = (index + albumThumbs.length) % albumThumbs.length;
+  const thumb = albumThumbs[currentGalleryIndex];
   const { src, alt } = thumb.dataset;
 
   galleryMainImg.classList.add('fading');
@@ -141,14 +143,28 @@ function showGalleryImage(index) {
   }, 150);
 
   galleryTitle.textContent = alt;
-  galleryCounter.textContent = `${currentGalleryIndex + 1} / ${galleryThumbs.length}`;
+  galleryCounter.textContent = `${currentGalleryIndex + 1} / ${albumThumbs.length}`;
   galleryThumbs.forEach(t => t.classList.toggle('active', t === thumb));
   centreActiveThumb();
 }
 
-galleryThumbs.forEach((thumb, index) => {
-  thumb.addEventListener('click', () => showGalleryImage(index));
+galleryThumbs.forEach(thumb => {
+  thumb.addEventListener('click', () => showGalleryImage(albumThumbs.indexOf(thumb)));
 });
+
+// Album tabs: show only that album's thumbnails and start from its first photo
+function showAlbum(album) {
+  albumTabs.forEach(tab => {
+    const on = tab.dataset.album === album;
+    tab.classList.toggle('active', on);
+    tab.setAttribute('aria-selected', on);
+  });
+  galleryThumbs.forEach(t => { t.hidden = t.dataset.album !== album; });
+  albumThumbs = galleryThumbs.filter(t => !t.hidden);
+  showGalleryImage(0);
+}
+
+albumTabs.forEach(tab => tab.addEventListener('click', () => showAlbum(tab.dataset.album)));
 
 document.getElementById('galleryPrev').addEventListener('click', () => showGalleryImage(currentGalleryIndex - 1));
 document.getElementById('galleryNext').addEventListener('click', () => showGalleryImage(currentGalleryIndex + 1));
